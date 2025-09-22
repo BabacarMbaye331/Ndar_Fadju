@@ -1,0 +1,309 @@
+.rendezVous_header_container {
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(to right,
+            rgba(140, 255, 255, 0.6),
+            /* blanc très visible à gauche */
+            rgba(18, 172, 142, 0.4),
+            /* vert intense au milieu */
+            rgba(18, 172, 142, 0.4)),
+        url("../images/rendezVous_header.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.rendezVous_header_content {
+    margin-top: 5em;
+    display: grid;
+    gap: 1em;
+    /* margin-bottom: 2em; */
+}
+
+.rendezVous_header_content h1 {
+    font-size: 2.5em;
+    font-weight: 800;
+    text-shadow: #000;
+    letter-spacing: .5px;
+}
+
+.rendezVous_header_descript {
+    display: flex;
+    justify-content: space-between;
+    gap: 3em;
+
+}
+
+.res {
+    font-size: 1.1em;
+    opacity: .8;
+}
+
+.decord {
+    font-size: 0.7em;
+    padding: 1px 5px;
+    background-color: var(--couleur-noir);
+    border-radius: 5px;
+    color: var(--blanc);
+}
+
+.decord span {
+    color: var(--deuxieme-couleur);
+    font-size: 1.5em;
+}
+
+.times_clock {
+    display: flex;
+    align-items: center;
+    gap: .3em;
+}
+
+.times_clock span {
+    color: var(--couleur-noir);
+    font-size: 2em;
+    ;
+    font-weight: 600;
+}
+
+.times_clock div h4 {
+    font-size: 1.1em;
+    margin-bottom: 0.2em;
+}
+
+/* contenue principale */
+.rendezVous_container {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 2em;
+    align-items: start;
+    margin-top: 2em;
+    margin-bottom: 5em;
+}
+
+.informations {
+    display: grid;
+    gap: 1em;
+}
+
+.informations_container,
+.form-rendezVous {
+    padding: 1em 1.5em;
+    background-color: var(--blanc);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    border-radius: 6px;
+}
+
+.informations_container h2 {
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+
+.information_content {
+    display: grid;
+    gap: 1em;
+}
+
+.informations_content_des {
+    display: flex;
+    gap: 0.6em;
+}
+
+.informations_content_des span {
+    font-size: 1.4em;
+    color: var(--couleur-noir);
+}
+
+.informations_content_des div h4 {
+    font-size: 1em;
+    color: var(--couleur-noir);
+}
+
+.informations_content_des div p {
+    font-size: 0.9em;
+    margin-top: 0.2em;
+}
+
+.information_urgences {
+    padding: .7em 1.5em;
+    background-color: red;
+    color: var(--blanc);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    border-radius: 6px;
+}
+
+.information_urgences h4 {
+    font-size: 1em;
+    margin-bottom: .7em;
+}
+
+.information_urgences p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* formulaire prendre rendez-vous */
+.globale_champs {
+    display: grid;
+    gap: 1em;
+}
+.globbale_champs_grid {
+    display: grid;
+    gap: 1.5em;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.form-rendezVous h2 {
+    font-size: 1.4em;
+    font-weight: 500;
+    letter-spacing: .2px;
+    margin-bottom: 1em;
+}
+
+.champs {
+    display: grid;
+    gap: 0.3em;
+}
+
+.champs label {
+    font-size: 1em;
+    font-weight: 600;
+    opacity: .8;
+}
+
+.champs input,
+.champs select,
+.champs textarea {
+    padding: 0.5em;
+    font-size: .9em;
+    outline: none;
+    border: 1.2px solid var(--couleur-noir);
+    border-radius: 5px;
+}
+
+.champs input:focus {
+    border: 3px solid var(--couleur-noir);
+}
+
+.champs select option {
+    font-size: 0.9em;
+}
+
+.envoieDemande {
+    padding: .6em 0;
+    color: var(--blanc);
+    border-radius: 5px;
+    font-size: .9em;
+    font-weight: 600;
+    letter-spacing: .7px;
+    background-color: var(--couleur-noir);
+    cursor: pointer;
+    transition: .3s ease-in;
+    margin-top: 0.3em;
+    border: none;
+}
+
+.envoieDemande:hover {
+    opacity: .9;
+}
+
+/* -----------------------responsive */
+@media (max-width: 992px) {
+    .rendezVous_container {
+        grid-template-columns: 280px 1fr;
+        gap: 1em;
+    }
+
+    .informations_container,
+    .information_urgences {
+        padding: 0.7em 1em;
+    }
+
+    .informations_container h2 {
+        font-size: 1.3em;
+    }
+
+    .champs input,
+    .champs select {
+        font-size: 1em;
+    }
+
+    .champs textarea {
+        font-size: 1.2em;
+    }
+}
+
+/* pour les tablettes et les petits  labtop */
+@media (max-width: 768px) {
+
+    /* header_renderVous */
+    .rendezVous_header_descript {
+        display: grid;
+        gap: 1em;
+    }
+
+    .decord {
+        width: 195px;
+        font-size: 0.8em;
+    }
+
+    .rendezVous_container {
+        grid-template-columns: 1fr;
+        gap: 2em;
+        margin-bottom: 1em;
+    }
+
+    .informations {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+    }
+
+}
+
+/* 576 pour les mobiles */
+@media (max-width: 576px) {
+    .informations {
+        grid-template-columns: 1fr;
+    }
+
+    .informations_content_des div h4 {
+        font-size: 1.2em;
+    }
+
+    .informations_container h2 {
+        font-size: 1.6em;
+    }
+
+    .form-rendezVous h2 {
+        font-size: 1.7em;
+    }
+    
+    .globbale_champs_grid {
+        grid-template-columns: 1fr;
+    }
+    .globale_champs {
+        gap: 1.5em;
+    }
+    .champs {
+        gap: 0.5em;
+    }
+    .champs label {
+        font-size: 1.3em;
+    }
+    .champs input,
+    .champs select {
+        padding: .7em;
+        width: 100%;
+        font-size: 1.5em;
+    }
+    .champs textarea {
+        font-size: 1.7em;
+    }
+    .envoieDemande {
+        font-size: 1.1em;
+    }
+}

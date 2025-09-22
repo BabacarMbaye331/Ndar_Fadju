@@ -1,0 +1,123 @@
+/* le style du contenue du  header_container*/
+.service_header_container {
+    width: 100%;
+    height: 90vh;
+    background-image: linear-gradient(to right,
+            rgba(140, 255, 255, 0.7),
+            /* blanc très visible à gauche */
+            rgba(18, 172, 142, 0.6),
+            /* vert intense au milieu */
+            rgba(18, 172, 142, 0.6)),
+        url("../images/header.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.serviice_header_titre {
+    margin-top: 5em;
+}
+.serviice_header_titre h1{
+    font-size: 2.5em;
+    font-weight: 800;
+    text-shadow: #000;
+    letter-spacing: .5px;
+}
+.serviice_header_titre p {
+    font-size: 1.1em;
+    width: 630px;
+    text-align: justify;
+    margin-top: 1.2em;
+    line-height: 1.5;
+    opacity: .8;
+    margin-bottom: 1.5em;
+}
+/* equipements */
+.equipement {
+    margin-top: 2em;
+    padding: 3em 0;
+}
+.equipement h2 {
+    text-align: center;
+    font-size: 1.7em;
+    font-weight: 600;
+    text-shadow: #000;
+    margin-bottom: 1.5em;
+    letter-spacing: .5px;
+}
+.equipement_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+}
+.equipement_card {
+    text-align: center;
+    padding: 2em 1.5em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    border-radius: 5px;
+    background-color: var(--blanc);
+    cursor: pointer;
+    transition: .3s ease-in;
+}
+.equipement_card:hover {
+    transform: scale(1.02);
+}
+.equipement_card span {
+    padding: 7px 9px;
+    background-color: var(--couleur-noir);
+    border-radius: 50%;
+    color: var(--blanc);
+    font-size: 1.3em;
+}
+.equipement_card h4 {
+    margin-top: 1.1em;
+    margin-bottom: 0.5em;
+    color: var(--text-noir);
+}
+.equipement_card p {
+    font-size: .9em;
+}
+
+/* -------------responsive */
+@media (max-width: 768px) {
+    /* service_header */
+    .serviice_header_titre p{
+        width: 500px;
+    }
+    /* equipements */
+    .equipement_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* 576 pour les mobiles */
+@media (max-width: 576px) {
+    body {
+        width: 630px;
+    }
+
+    /* bouton prendre rendez-vous du header */
+    .prendezVous {
+        width: 200px;
+    }
+    /* equipements */
+    .equipement_grid {
+        grid-template-columns: 1fr;
+    }
+    .equipement_card {
+        padding: 3em 0;
+    }
+    .equipement_card span {
+        font-size: 2em;
+    }
+    .equipement_card h4 {
+        font-size: 1.2em;
+    }
+    .equipement_card p{
+        font-size: 1.2em;
+    }
+}

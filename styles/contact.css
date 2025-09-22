@@ -1,0 +1,195 @@
+.navbar {
+    background-color: var(--blanc);
+    box-shadow: inset 0 -1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.contact_container {
+    margin-top: 7.5vh;
+}
+
+.desc_contact {
+    background-color: #e0f7fa;
+    padding: 0.5em 0;
+    text-align: center;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.desc_contact span {
+    color: var(--couleur-noir);
+    font-size: 1.1em;
+}
+
+.contact_content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    margin-top: 3em;
+}
+
+.contact_content_info {
+    display: grid;
+    gap: 1em;
+}
+
+.details,
+.horaire_ouverture,
+.contact_form {
+    padding: 1.5em;
+    background-color: var(--blanc);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+}
+
+.details h2,
+.contact_form h2 {
+    margin-bottom: 1em;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.contact_inf_grid {
+    display: grid;
+    gap: 0.7em;
+}
+
+.contact_inf_card {
+    display: flex;
+    gap: 1em;
+    align-items: start;
+}
+
+.contact_inf_card span {
+    font-size: 1.3em;
+    font-weight: 500;
+    opacity: .7;
+}
+
+.contact_inf_card div h4 {
+    font-size: 1.1em;
+    letter-spacing: .9px;
+    opacity: .7;
+}
+
+.contact_inf_card div p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+.horaire_ouverture h3 {
+    font-size: 1.1em;
+    margin-bottom: .8em;
+}
+
+.horaire_ouverture div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.horaire_ouverture div p {
+    line-height: 1.5;
+    font-size: 0.9em;
+    opacity: .8;
+}
+
+/* formulaire contact */
+.form_contacter {
+    display: grid;
+    gap: 1em;
+}
+
+.libeler {
+    display: grid;
+    gap: 0.3em;
+}
+
+.libeler label {
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.libeler input,
+.libeler select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid var(--couleur-noir);
+    border-radius: 6px;
+    font-size: 1em;
+    outline: none;
+}
+
+.libeler input:focus,
+.libeler select:focus {
+    border: 2px solid var(--couleur-noir);
+}
+
+#meaasage_contact {
+    border-radius: 5px;
+    padding: 1em;
+}
+
+.btn_envoie {
+    font-size: 1em;
+    padding: 0.4em 0;
+    background-color: var(--couleur-noir);
+    color: var(--blanc);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .3s ease-in;
+    border: none;
+    outline: none;
+    font-weight: 600;
+}
+
+.btn_envoie:hover {
+    opacity: .8;
+}
+
+/* -----------------responsive */
+@media (max-width: 992px) {
+    .contact_inf_card div h4 {
+        font-size: 1.3em;
+    }
+    .contact_inf_card div p {
+        font-size: 1em;
+    }
+    .horaire_ouverture h3 {
+        font-size: 1.3em;
+    }
+    .horaire_ouverture div p {
+        font-size: 1.1em;
+    }
+    .libeler label {
+        font-size: 1.1em;
+    }
+    .libeler input,
+    .libeler select {
+        padding: 8px;
+    }
+    .libeler input,
+    .libeler select {
+        font-size: 1.1em;
+    }
+    #meaasage_contact {
+        font-size: 1.4em;
+    }
+    .btn_envoie {
+        font-size: 1.1em;
+    }
+}
+@media (max-width: 768px) {
+    .contact_content {
+        grid-template-columns: 1fr;
+    }
+    .contact_content_info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 576 pour les mobiles */
+@media (max-width: 576px) {
+    .contact_content_info {
+        grid-template-columns: 1fr;
+    }
+}

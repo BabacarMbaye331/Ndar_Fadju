@@ -1,0 +1,308 @@
+.navbar {
+    background-color: var(--blanc);
+    box-shadow: inset 0 -1px 1px rgba(0, 0, 0, 0.1);
+}
+.service_urgence_container {
+    margin-top: 7vh;
+    background-color: #ffe4e1;
+}
+.alert {
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+.alert span {
+    color: var(--deuxieme-couleur) !important;
+}
+.urgence_container {
+    background-color: var(--blanc) !important;
+}
+.urgence_content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5em;
+    padding-top: 4em;
+}
+.urgence_content_description h2 {
+    font-size: 2em;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: .8em;
+}
+.urgence_descript {
+    font-size: 1.1em;
+    text-align: justify;
+    line-height: 1.3;
+    opacity: .8;
+}
+
+.estime {
+    background-image: linear-gradient(to right,
+            rgba(140, 255, 255, 0.4),
+            rgba(18, 172, 142, 0.1),
+            rgba(18, 172, 142, 0.1));
+    margin-top: 1.1em;
+    display: flex;
+    gap: .4em;
+    border-left: 2px solid var(--deuxieme-couleur);
+    padding: 0.5em 0 0.5em 2em;
+    align-items: start;
+}
+.estime .clock {
+    font-size: 1.5em;
+    color: var(--couleur-noir);
+}
+.estime div h5 {
+    opacity: .8;
+    font-size: 1.1em;
+    margin-bottom: 0.4em;
+}
+.estime div p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+.estime div p span {
+    color: var(--couleur-noir);
+    font-size: 0.8em;
+}
+.itineraire {
+    margin: 1.5em 0;
+    border: none;
+    padding: .8em 1.7em;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: .9em;
+    font-weight: 600;
+    transition: .3s ease-in;
+    background-color: var(--couleur-noir);
+    color: var(--blanc);
+}
+.itineraire:hover {
+    opacity: .8;
+}
+
+.urgence_content_image img {
+    width: 90%;
+    margin: auto;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* urgence disponibles */
+.urgence_disponible {
+    margin-top: 5em;
+}
+.urgence_disponible h2 {
+    text-align: center;
+    font-size: 1.7em;
+    margin-bottom: 1.5em;
+}
+.urgence_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2em;
+}
+.urgence_card {
+    padding:1em 1.5em;
+    background-color: var(--blanc);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    transition: .3s ease-in;
+}
+.urgence_card:hover {
+    transform: scale(1.02);
+}
+.urgence_card span{
+    padding: 5px 7px;
+    font-size: 1.4em;
+    border-radius: 50%;
+    /* background-color: var(--premier-couleur); */
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--blanc);
+}
+.urgence_card div h4{
+    margin: 1em 0;
+    opacity: .7;
+}
+.urgence_card div p {
+    font-size: 0.9em;
+}
+.urgence_doctor {
+    text-align: right;
+    margin-top: 0.5em;
+    opacity: .7;
+    font-weight: 600;
+}
+/* informations urgences */
+.info_urgence_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5em;
+    margin-top: 5em;
+}
+.info_urgence_pratique h3 {
+    margin-bottom: 0.7em;
+    font-size: 1.3em;
+}
+.inf_pratique_doc, .trie_urgence {
+    /* background-color: var(--blanc); */
+    background-color: #eee;
+    padding: 1.5em;
+    box-shadow: 0 4px  8px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+}
+.inf_pratique_doc h4, .trie_urgence h4 {
+    margin-bottom: 0.5em;
+}
+.inf_pratique_doc h4 span, .trie_urgence h4 span {
+    opacity: .5;
+    font-size: 1.1em;
+}
+.inf_pratique_doc ul li {
+    padding: 0.2em 0;
+    font-size: 0.8em;
+}
+.trie_urgence {
+    margin-top: 1em;
+}
+.trie_urgence p {
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+.trie_urgence p span {
+    font-size: 0.7em;
+}
+/* localisation */
+.info_localisation h3 {
+    margin-bottom: 0.7em;
+    font-size: 1.3em;
+}
+.info_localisation div iframe {
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.lieu {
+    margin-top: 1em;
+    background-color: var(--blanc);
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5em;
+}
+.lieu h4 {
+    font-size: 1.1em;
+    margin-bottom: .8em;
+}
+.lieu_container {
+    display: grid;
+    gap: 0.5em;
+}
+.lieu_content {
+    display: flex;
+    gap: 0.5em;
+}
+.lieu_content span {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.lieu_content div h5 {
+    font-size: .9em;
+    font-weight: 600;
+    opacity: .7;
+}
+.lieu_content div p {
+    font-size: 0.9em;
+}
+/* -------------------responsive */
+/* pour les grandes tablette ou es petits labtop */
+@media (max-width: 992px) {
+    .urgence_content_image img {
+        width: 100%;
+    }
+    .urgence_grid {
+        gap: 1.2em;
+    }
+    .info_urgence_container {
+        grid-template-columns: 1fr;
+        margin-bottom: 4em;
+    }
+    .contain_pratique{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+        gap: 1.5em;
+    }
+    .localisation_contain {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5em;
+        align-items: start;
+    }
+    .trie_urgence {
+        margin-top: 0;
+    }
+}
+/* pour les talettes */
+@media (max-width: 768px) {
+    .urgence_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2em;
+    }
+    .urgence_card div h4 {
+        font-size: 1.2em;
+        letter-spacing: .8px;
+    }
+    .urgence_card div p {
+        font-size: 1.1em;
+    }
+    .info_urgence_pratique h3, .info_localisation h3 {
+        font-size: 1.4em;
+    }
+    .inf_pratique_doc h4,
+    .trie_urgence h4,
+    .lieu h4 {
+        font-size: 1.2em;
+    }
+    .inf_pratique_doc ul li,
+    .trie_urgence p,
+    .lieu_content div p {
+        font-size: 1.1em;
+    }
+    .lieu_content div h5 {
+        font-size: 1.1em;
+        margin-bottom: 0.2em;
+    }
+}
+/* 576 pour les mobiles */
+@media (max-width: 576px) {
+    .urgence_content {
+        grid-template-columns: 1fr;
+    }
+    .urgence_descript {
+        font-size: 1.5em;
+    }
+    .estime div h5 {
+        font-size: 1.5em;
+    }
+    .estime div p {
+        font-size: 1.3em;
+    }
+    .itineraire{
+        font-size: 1.2em;
+    }
+    .urgence_content_image img {
+        height: 400px;
+    }
+    .urgence_grid {
+        grid-template-columns: 1fr;
+    }
+    .urgence_card div h4 {
+        font-size: 1.3em;
+    }
+    .urgence_card div p {
+        font-size: 1.2em;
+    }
+    .contain_pratique, .localisation_contain {
+        grid-template-columns: 1fr;
+    }
+}

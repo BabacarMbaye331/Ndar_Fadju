@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link accueil.css -->
+    <link rel="stylesheet" href="accueil.css">
+    <!-- link remixicom pour les icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Ndar Fadju</title>
+</head>
+
+<body>
+    <!-- en tçete de la page -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="barre de navigation">
+            <div class="nav-links">
+                <div class="logo">
+                    <a href="#"><span class="logo-icon"><i class="ri-service-line"></i></span> Ndar <span
+                            class="change">Fadju</span>
+                    </a>
+                </div>
+                <ul id="liens_pages">
+                    <li><a href="#" aria-current="accueil" class="home">Accueil</a></li>
+                    <li><a href="pages/service.html">Services</a></li>
+                    <li><a href="pages/rendezVous.html">Rendez-vous</a></li>
+                    <li><a href="pages/urgence.html">Urgence</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="pages-socials">
+                <div class="pages-socials-spans">
+                    <span><i class="ri-whatsapp-line"></i></span>
+                    <span><i class="ri-linkedin-fill"></i></span>
+                    <span><i class="ri-instagram-line"></i></span>
+                </div>
+                <span id="notification"><i class="ri-notification-3-line"></i></span>
+                <div class="togle_nav">
+                    <button id="open_menu" aria-controls="liens_pages" aria-expanded="false"><span><i
+                                class="ri-menu-3-line"></i></span></button>
+                    <button id="close_menu"><span><i class="ri-close-large-line"></i></span></button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="header_container section_container">
+            <section class="header_content">
+                <div class="dispo">
+                    <a href="./pages/service.html"><span><i class="ri-verified-badge-fill"></i></span> Service
+                        disponible 24h / 7</a>
+                </div>
+                <div class="titre_header">
+                    <!-- <h1>Des services modernes pour votre bien etre.</h1> -->
+                    <h1>Des soins de qualités , votre santé notre préoccupation</h1>
+                    <p>
+                        Bienvenue sur le site officielle <em><i>Ndar Fadju</i></em>. Notre etablissement met à votre
+                        disposition des soins
+                        de qualité, une équipe médicale expérmentée et des services modernes pour répondre à vos besoins
+                        de santé.
+                    </p>
+                </div>
+                <div class="socials_header">
+                    <p><span><i class="ri-user-add-line"></i></span> 0 patients</p>
+                    <p><span><i class="ri-git-close-pull-request-line"></i></span> certifié</p>
+                    <p><span><i class="ri-time-line"></i></span> Depuis 2025</p>
+                </div>
+                <div class="btns_header">
+                    <a href="./pages/rendezVous.html"><button class="prendezVous">Prendre rendez-vous</button></a>
+                    <a href="./pages/urgence.html"><button class="urgence">Service d' urgence</button></a>
+                </div>
+            </section>
+        </section>
+        <!-- ovelay pour rendre mon page floue en format mobile -->
+         <div id="overlay"></div>
+        <!-- Fenêtre de chat (au début cachée) -->
+        <div id="dialogue" aria-haspopup="false" aria-hidden="false" role="fenêtre chat">
+            <div class="chat-header">
+                <h4>Assistant médical virtuel</h4>
+                <button id="close_chat"><i class="ri-close-line"></i></button>
+            </div>
+            <div id="chat-body">
+                <p><strong>IA:</strong> Bonjour 👋 Je suis votre assistant santé en ligne. Posez-moi une question.
+                </p>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat_input" placeholder="Écrivez votre question..." />
+                <button id="send_message"><i class="ri-send-plane-2-line"></i></button>
+            </div>
+        </div>
+        <!-- fin fenetre chat  -->
+        <button aria-label="bouton message" role="chat"><span id="messagerie" aria-controls="dialogue">
+                <i class="ri-message-3-line"></i></span>
+        </button>
+    </header>
+
+    <!-- section principale -->
+    <main role="section  ndar fadju" aria-label="contenue principale">
+        <!--section service  -->
+        <section class="section_container">
+            <section class="service_container" aria-label="contenue service">
+                <header role="en tete du section service" aria-label="section service" class="service-descrip">
+                    <div>
+                        <h2>Nos Services</h2>
+                        <p>
+                            Notre service speciale garantie une prise en charge sur mesure, alliant qualité, confort et
+                            attention particulier.
+                        </p>
+                    </div>
+                    <div>
+                        <a href="pages/service.html"><button class="btn_service">Service</button></a>
+                    </div>
+                </header>
+                <section class="service_grid" aria-label="services section">
+                    <div class="service_card">
+                        <img src="images/salle_1.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Neurologie</h4>
+                                <p class="dispo_border"><span><i class="ri-contrast-drop-2-line"></i></span> Disponible
+                                </p>
+                            </div>
+                            <p class="cript">
+                                Notre service de neurogie offre une prise en charge compléte des
+                                pathologies du systémes nerveux.
+                            </p>
+                            <div class="dispo_soigne">
+                                <p><span><i class="ri-sketching"></i></span> Les migraines chroniques</p>
+                                <p><span><i class="ri-water-flash-line"></i></span> La neuropathie diabétique</p>
+                                <p><span><i class="ri-eth-fill"></i></span> La maladie de Parkinson</p>
+                            </div>
+                            <a href="pages/service.html" class="crenaux">voire plus</a>
+                        </div>
+                    </div>
+                    <div class="service_card">
+                        <img src="images/cardio.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Cardiologie</h4>
+                                <p class="non-dispo_border"><span><i class="ri-sip-fill"></i></span> non-Disponible
+                                </p>
+                            </div>
+                            <p class="cript">
+                                Notre service de cardiologue utilise des équipements de dernieres
+                                génération pour le diagnostic et le traitement des médicales cardiques.
+                            </p>
+                            <p class="card_specialistes">Dr. non disponible</p>
+                        </div>
+                    </div>
+                    <div class="service_card">
+                        <img src="images/genico.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Gynécologie & Maternité</h4>
+                                <p class="dispo_border"><span><i class="ri-contrast-drop-2-line"></i></span> Disponible
+                                </p>
+                            </div>
+                            <p class="cript">
+                                Suivi de la santé de la femme, accompagnement de la grossesse, accouchement
+                                et soins postnataux pour la mère et le bébé.
+                            </p>
+                            <p class="card_specialistes">
+                                <span>Dr. Emily Smith génicologue,</span>
+                                <span> Dr. Touré neurologue & cardilogue</span>
+                            </p>
+                            <a href="pages/service.html" class="crenaux">voire plus</a>
+                        </div>
+                    </div>
+                    <div class="service_card">
+                        <img src="images/med_generale.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Médecine générale</h4>
+                                <p class="dispo_border"><span><i class="ri-contrast-drop-2-line"></i></span> Disponible
+                                </p>
+                            </div>
+                            <p class="cript">
+                                Un service de soins qui accompagne chaque patient dans sa santé, de la prévention aux
+                                traitements,
+                                avec une attention particulière.
+                            </p>
+                            <p class="card_specialistes">
+                                <span>Dr. Moussa Beye (Suivi de patient chronique)</span>
+                                <span>Dr. Oumou kebe (Consultation de routine)</span>
+                                <span>Dr. Soukeyna (Consultation gériatrique)</span>
+                            </p>
+                            <a href="pages/service.html" class="crenaux">voire plus</a>
+                        </div>
+                    </div>
+                    <div class="service_card">
+                        <img src="images/dentiste.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Dentisterie</h4>
+                                <p class="dispo_border"><span><i class="ri-contrast-drop-2-line"></i></span> Disponible
+                                </p>
+                            </div>
+                            <p class="cript">
+                                Le service permet aux utilisateurs de bénéficier de consultations dentaires générales
+                                tels que le traitement des caries, l'extraction des dents ou la pose de prothèses.
+                            </p>
+                            <div class="dispo_soigne">
+                                <p><span><i class="ri-shake-hands-fill"></i></span> Consultation dentaire générale</p>
+                                <p><span><i class="ri-brush-ai-fill"></i></span> Détartrage et nettoyage des dents</p>
+                                <p><span><i class="ri-crop-fill"></i></span> Dépistage des maladies des gencives</p>
+                            </div>
+                            <a href="pages/service.html" class="crenaux">voire plus</a>
+                        </div>
+                    </div>
+                    <div class="service_card">
+                        <img src="images/dermatologie.jpg" alt="salle patience">
+                        <div class="service_card_content">
+                            <div class="service_nom">
+                                <h4>Dermatologie</h4>
+                                <p class="non-dispo_border"><span><i class="ri-sip-fill"></i></span> non-Disponible</p>
+                            </div>
+                            <p class="cript">
+                                La section Dermatologie est consacrée à la prévention,
+                                au diagnostic et au traitement des maladies de la peau, des cheveux et des ongles.
+                            </p>
+                            <p class="card_specialistes">Dr. non disponible</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+            <!-- sectio à propos de nous -->
+            <section class="propos_container" aria-label="a propos de nous">
+                <div class="propos_description">
+                    <h2>A propos de Ndar Fadju</h2>
+                    <p>
+                        <span>Ndar Fadju</span> s'impose comme un centre de santé moderne, où l'expertise médicale
+                        rencontre
+                        l'innovation technologique. Notre établissement s'appuie sur des équipements de dernière
+                        génération et des pratiques médicales reconnues pour offrir des soins sûrs, rapides et
+                        efficaces.
+                    </p>
+                    <br>
+                    <p>
+                        Nous mettons un point d'honneur à développer des services accessibles à tous, dans un cadre
+                        accueillant et sécurisé. Notre vision est d'aller au-delà des soins traditionnels en intégrant
+                        la recherche, la prévention et l'éducation à la santé dans notre mission quotidienne.
+                    </p>
+                    <br>
+                    <p>
+                        Chaque jour, nos équipes s'investissent avec passion et dévouement pour construire un avenir où
+                        la santé de chaque patient est protégée, valorisée et respectée.
+                    </p>
+
+                </div>
+                <div class="propos_image">
+                    <img src="images/doc1.jpg" alt="image sur à propos de Ndar fadju">
+                </div>
+            </section>
+            <!-- section prendre rendez-vous -->
+            <section class="rendez_vous-contanier" aria-label="prendre rendez-vous">
+                <h2>Prendre rendez-vous</h2>
+                <p class="rendeez_vous_text">
+                    Gagnez du temps en prenant facilement votre rendez-vous en ligne, sans avoir à vous déplacer.
+                </p>
+                <div class="rendez_vous_grid">
+                    <div class="rendez_vous_card mail_card">
+                        <a href="./pages/contact.html">
+                            <span><i class="ri-mail-ai-line"></i></span>
+                            <h4>contactez par email</h4>
+                            <p>ndarFadju@gmail.com</p>
+                            <p>ou sur sur notre page<small style="text-decoration: underline;"> contact</small></p>
+                        </a>
+                    </div>
+                    <div class="rendez_vous_card appel_card">
+                        <a href="./pages/contact.html">
+                            <span><i class="ri-phone-fill"></i></span>
+                            <h4>Téléphone</h4>
+                            <p>+221 77 072 37 37</p>
+                        </a>
+                    </div>
+                    <div class="rendez_vous_card urgence_card">
+                        <a href="./pages/urgence.html">
+                            <span><i class="ri-megaphone-fill"></i></span>
+                            <h4>Urgent</h4>
+                            <p>appeler sur <small style="color: red; font-size: 1.2em; font-weight: bold;">18</small>
+                            </p>
+                            <p>ou sur notre page <small style="text-decoration: underline;">urgent</small></p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- pourquoi nous -->
+            <section class="pouquoi_nous">
+
+                <div class="pourquoi_image">
+                    <img src="images/doc2.jpg" alt="">
+                </div>
+
+                <div class="pourquoi_description">
+                    <h2>Pourquoi Ndar Fadju</h2>
+                    <p class="pourquoi_description_para">
+                        Avec des infrastructures à la pointe de la technologie et une approche centrée sur le
+                        patient,
+                        nous
+                        allions expertise et humanité pour garantir des soins sûrs et efficaces.
+                    </p>
+                    <div class="pourquoi_descrip_grid">
+                        <div class="pourquoi_descrip_card">
+                            <span><i class="ri-hand-heart-line"></i></span>
+                            <div class="pourquoi_descrip_card_text">
+                                <h4>Suivi de prévention et conseils de santé</h4>
+                                <p>
+                                    Avec des unités de soins intensifs modernes et équipées des dernières technologies.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="pourquoi_descrip_card">
+                            <span><i class="ri-truck-line"></i></span>
+                            <div class="pourquoi_descrip_card_text">
+                                <h4>Soins ambulanciers gratuits</h4>
+                                <p>
+                                    Avec des unités de soins intensifs modernes et équipées des dernières technologies,
+                                    nous
+                                    offrons un suivi constant et personnalisé pour les patients en état critique
+                                </p>
+                            </div>
+                        </div>
+                        <div class="pourquoi_descrip_card">
+                            <span><i class="ri-stethoscope-line"></i></span>
+                            <div class="pourquoi_descrip_card_text">
+                                <h4>Consultation gratuits</h4>
+                                <p>
+                                    Avec des unités de soins intensifs modernes et équipées des dernières technologies,
+                                    nous
+                                    offrons un suivi constant et personnalisé pour les patients en état critique
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- nos specialiste -->
+            <section class="specialistes">
+                <header class="header_specialiste">
+                    <div>
+                        <h2>Nos specialistes</h2>
+                        <p>
+                            Nos spécialistes mettent leur expertise au service de votre santé. Chacun d'eux est
+                            qualifié et s'engage à offrir des soins qualité.
+                        </p>
+                    </div>
+                    <div class="head_specialiste_icons">
+                        <span><i class="ri-arrow-left-line"></i></span>
+                        <span><i class="ri-arrow-right-line"></i></span>
+                    </div>
+                </header>
+                <div class="doctor_grid">
+                    <div class="doctor_card">
+                        <div class="doctor_card_image">
+                            <img src="images/doc3.jpg" alt="">
+                            <div class="icons_socials">
+                                <span><i class="ri-instagram-line"></i></span>
+                                <span><i class="ri-facebook-fill"></i></span>
+                                <span><i class="ri-service-fill"></i></span>
+                                <span><i class="ri-twitter-fill"></i></span>
+                            </div>
+                        </div>
+                        <h4>Dr. Emily Smith</h4>
+                        <p>Gynécologie</p>
+                    </div>
+                    <div class="doctor_card">
+                        <div class="doctor_card_image">
+                            <img src="images/doc4.jpg" alt="">
+                            <div class="icons_socials">
+                                <span><i class="ri-instagram-line"></i></span>
+                                <span><i class="ri-facebook-fill"></i></span>
+                                <span><i class="ri-service-fill"></i></span>
+                                <span><i class="ri-twitter-fill"></i></span>
+                            </div>
+                        </div>
+                        <h4>Dr. Moussa Dieng</h4>
+                        <p>Dentiste</p>
+                    </div>
+                    <div class="doctor_card">
+                        <div class="doctor_card_image">
+                            <img src="images/doc5.jpg" alt="">
+                            <div class="icons_socials">
+                                <span><i class="ri-instagram-line"></i></span>
+                                <span><i class="ri-facebook-fill"></i></span>
+                                <span><i class="ri-service-fill"></i></span>
+                                <span><i class="ri-twitter-fill"></i></span>
+                            </div>
+                        </div>
+                        <h4>Dr. Modou Pouye</h4>
+                        <p>Cardiologie</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- partie footer pied du page -->
+    <footer>
+        <section class="section_footer_container">
+            <div class="section_container section_footer-content">
+                <div class="card_footer_content_desc">
+                    <h4><a href="#"><i class="ri-service-line"></i> Ndar <span>Fadju</span></a></h4>
+                    <p>
+                        Ndar Fadju est une plateforme hospitalière en ligne conçue pour rapprocher les services de
+                        santé
+                        des populations.
+                    </p>
+                    <p>
+                        Son objectif est de moderniser l'accès aux soins en offrant un espace numérique
+                        complet, intuitif et sécurisé.
+                    </p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Pages</h5>
+                    <a href="#">Accueil</a>
+                    <a href="pages/service.html">Services</a>
+                    <a href="#">Rendez-vous</a>
+                    <a href="#">Urgence</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Services</h5>
+                    <p>Termes de recherche</p>
+                    <p>Recherche avancés</p>
+                    <p>Polotique de confidentialité</p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Contacts</h5>
+                    <p><i class="ri-map-pin-fill"></i> 221, Saint_Louis Sénégal, Pikine Tableau Walo</p>
+                    <p><i class="ri-mail-fill"></i> support@fadju.com</p>
+                    <p><i class="ri-phone-fill"></i> (+221) 77 072 20 20</p>
+                </div>
+            </div>
+        </section>
+        <section class="copiright">
+            <p>
+                copiright @2025 Ndar Fadju une platforme hospitalier
+            </p>
+            <p>
+                <span><i class="ri-instagram-line"></i></span>
+                <span><i class="ri-facebook-fill"></i></span>
+                <span><i class="ri-service-fill"></i></span>
+                <span><i class="ri-twitter-fill"></i></span>
+            </p>
+        </section>
+    </footer>
+
+
+    <!-- partie javascript -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link rendezVous.css -->
+    <link rel="stylesheet" href="../accueil.css">
+    <!-- link service.css -->
+    <link rel="stylesheet" href="../styles/rendezVous.css">
+    <!-- link remixicom pour les icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Prendre rendez-vous Ndar Fadju</title>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="barre de navigation">
+            <div class="nav-links">
+                <div class="logo">
+                    <a href="../index.html"><span class="logo-icon"><i class="ri-service-line"></i></span> Ndar <span
+                            class="change">Fadju</span>
+                    </a>
+                </div>
+                <ul id="liens_pages">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="#" aria-current="accueil" class="home">Rendez-vous</a></li>
+                    <li><a href="urgence.html">Urgence</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="pages-socials">
+                <div class="pages-socials-spans">
+                    <span><i class="ri-whatsapp-line"></i></span>
+                    <span><i class="ri-linkedin-fill"></i></span>
+                    <span><i class="ri-instagram-line"></i></span>
+                </div>
+                <span id="notification"><i class="ri-notification-3-line"></i></span>
+                <div class="togle_nav">
+                    <button id="open_menu" aria-controls="liens_pages" aria-expanded="false"><span><i
+                                class="ri-menu-3-line"></i></span></button>
+                    <button id="close_menu"><span><i class="ri-close-large-line"></i></span></button>
+                </div>
+            </div>
+        </nav>
+        <section class="rendezVous_header_container section_container">
+            <div class="rendezVous_header_content">
+                <h1>Prendre rendez-vous</h1>
+                <div class="rendezVous_header_descript">
+                    <p class="res"> Recevez votre consultation en une seule clic avec nos spécialistes.</p>
+                    <p class="decord"><span><i class="ri-quill-pen-ai-fill"></i></span>rendez-vous médical en ligne</p>
+                </div>
+                <div class="times_clock">
+                    <span><i class="ri-time-line"></i></span>
+                    <div>
+                        <h4>Réponse rapide</h4>
+                        <p>Confirmation sous 24h maximum</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ovelay pour rendre mon page floue en format mobile -->
+        <div id="overlay"></div>
+        <!-- Fenêtre de chat (au début cachée) -->
+        <div id="dialogue" aria-haspopup="false" aria-hidden="false" role="fenêtre chat">
+            <div class="chat-header">
+                <h4>Assistant médical virtuel</h4>
+                <button id="close_chat"><i class="ri-close-line"></i></button>
+            </div>
+            <div id="chat-body">
+                <p><strong>IA:</strong> Bonjour 👋 Je suis votre assistant santé en ligne. Posez-moi une question.
+                </p>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat_input" placeholder="Écrivez votre question..." />
+                <button id="send_message"><i class="ri-send-plane-2-line"></i></button>
+            </div>
+        </div>
+        <!-- fin fenetre chat  -->
+
+        <button aria-label="bouton message" role="chat"><span id="messagerie"><i
+                    class="ri-message-3-line"></i></span></button>
+    </header>
+
+    <!-- contenue principale -->
+    <main>
+        <section class="section_container">
+            <section class="rendezVous_container">
+                <div class="informations">
+                    <div class="informations_container">
+                        <h2>Pourquoi nous choisir ?</h2>
+                        <div class="information_content">
+                            <div class="informations_content_des">
+                                <span><i class="ri-slideshow-line"></i></span>
+                                <div>
+                                    <h4>Rendez-vous rapide</h4>
+                                    <p>Diponibilités sous 48h</p>
+                                </div>
+                            </div>
+                            <div class="informations_content_des">
+                                <span><i class="ri-git-pull-request-line"></i></span>
+                                <div>
+                                    <h4>Experts qualifiés</h4>
+                                    <p>Medecins spécialistes</p>
+                                </div>
+                            </div>
+                            <div class="informations_content_des">
+                                <span><i class="ri-heart-pulse-line"></i></span>
+                                <div>
+                                    <h4>Suivi personnalisé</h4>
+                                    <p>Accompagnement dédié</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="information_urgences">
+                        <h4>Urgence 24h/7</h4>
+                        <p>En cas d'urgence contactez directement le 15 ou rendez-vous <strong>urgence</strong></p>
+                    </div>
+                </div>
+                <form action="" role="rendezVous" aria-label="prendre rendez-vous" class="form-rendezVous">
+                    <h2>Formulaire de rendez-vous</h2>
+                    <div class="globale_champs">
+                        <div class="globbale_champs_grid">
+                            <div class="champs">
+                                <label for="prenom">Prenom</label>
+                                <input type="text" id="prenom" name="prenom">
+                            </div>
+                            <div class="champs">
+                                <label for="nom">Nom</label>
+                                <input type="text" id="nom" name="nom">
+                            </div>
+                            <div class="champs">
+                                <label for="tel">Numero téléphone</label>
+                                <input type="tel" id="tel" name="telephone">
+                            </div>
+                            <div class="champs">
+                                <label for="heure">choisis un spécialiste</label>
+                                <select name="horaire" id="heure">
+                                    <option value="">Choisir...</option>
+                                    <option value="09h-11h">Dr. Diagne</option>
+                                    <option value="11h-13h">Dr. Faty Mbaye</option>
+                                    <option value="15h-15h">Dr. Ndour</option>
+                                </select>
+                            </div>
+                            <div class="champs">
+                                <label for="date">Date du rendez-vous</label>
+                                <input type="date" id="date" name="date">
+                            </div>
+                            <div class="champs">
+                                <label for="heure">choisis un creneau</label>
+                                <select name="horaire" id="heure">
+                                    <option value="">Choisir...</option>
+                                    <option value="09h-11h">09h - 11h</option>
+                                    <option value="11h-13h">11h - 13h</option>
+                                    <option value="15h-15h">15h - 17h</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="champs">
+                            <label for="messsage"></label>
+                            <textarea name="message" id="massage" rows="6"
+                                placeholder="Motif du rendez-vous"></textarea>
+                        </div>
+                        <button type="submit" class="envoieDemande">Confirmer demande
+                            <span><i class="ri-corner-up-right-fill"></i></span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- complementaire -->
+            <div class="rendez_vous_grid">
+                <div class="rendez_vous_card mail_card">
+                    <a href="#">
+                        <span><i class="ri-mail-ai-line"></i></span>
+                        <h4>contactez par email</h4>
+                        <p>ndarFadju@gmail.com</p>
+                        <p>ou sur sur notre page<small style="text-decoration: underline;"> contact</small></p>
+                    </a>
+                </div>
+                <div class="rendez_vous_card appel_card">
+                    <a href="#">
+                        <span><i class="ri-phone-fill"></i></span>
+                        <h4>Téléphone</h4>
+                        <p>+221 77 072 37 37</p>
+                    </a>
+                </div>
+                <div class="rendez_vous_card urgence_card">
+                    <a href="#">
+                        <span><i class="ri-megaphone-fill"></i></span>
+                        <h4>Urgent</h4>
+                        <p>appeler sur <small style="color: red; font-size: 1.2em; font-weight: bold;">18</small>
+                        </p>
+                        <p>ou sur notre page <small style="text-decoration: underline;">urgent</small></p>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- partie footer pied du page -->
+    <footer>
+        <section class="section_footer_container">
+            <div class="section_container section_footer-content">
+                <div class="card_footer_content_desc">
+                    <h4><a href="#"><i class="ri-service-line"></i> Ndar <span>Fadju</span></a></h4>
+                    <p>
+                        Ndar Fadju est une plateforme hospitalière en ligne conçue pour rapprocher les services de
+                        santé
+                        des populations.
+                    </p>
+                    <p>
+                        Son objectif est de moderniser l'accès aux soins en offrant un espace numérique
+                        complet, intuitif et sécurisé.
+                    </p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Pages</h5>
+                    <a href="#">Accueil</a>
+                    <a href="pages/service.html">Services</a>
+                    <a href="#">Rendez-vous</a>
+                    <a href="#">Urgence</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Services</h5>
+                    <p>Termes de recherche</p>
+                    <p>Recherche avancés</p>
+                    <p>Polotique de confidentialité</p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Contacts</h5>
+                    <p><i class="ri-map-pin-fill"></i> 221, Saint_Louis Sénégal, Pikine Tableau Walo</p>
+                    <p><i class="ri-mail-fill"></i> support@fadju.com</p>
+                    <p><i class="ri-phone-fill"></i> (+221) 77 072 20 20</p>
+                </div>
+            </div>
+        </section>
+        <section class="copiright">
+            <p>
+                copiright @2025 Ndar Fadju une platforme hospitalier
+            </p>
+            <p>
+                <span><i class="ri-instagram-line"></i></span>
+                <span><i class="ri-facebook-fill"></i></span>
+                <span><i class="ri-service-fill"></i></span>
+                <span><i class="ri-twitter-fill"></i></span>
+            </p>
+        </section>
+    </footer>
+
+
+    <!-- partie javascript -->
+    <script src="../script.js"></script>
+</body>
+
+</html>

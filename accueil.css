@@ -1,0 +1,1325 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --premier-couleur: #12acBe;
+    --couleur-noir: #0d846c;
+    --couleur-blanc: #e9f7f7;
+    --text-noir: #333;
+    --text-blanc: #767268;
+    --blanc: #fff;
+    --deuxieme-couleur: #fd923c;
+    --max-width: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: var(--max-width);
+    font-family: "Roboto", sans-serif;
+}
+
+.section_container {
+    padding: 2.5em 5em;
+}
+
+main {
+    width: 100%;
+}
+
+/* toogle menu */
+#open_menu,
+#close_menu {
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    border: 0;
+    margin: -1px;
+    padding: 0;
+}
+
+
+/* navigation */
+.navbar {
+    width: 100%;
+    height: 10vh;
+    padding: 2em 5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    top: 0;
+    transition: background-color 0.3s ease;
+    /* animation douce */
+    z-index: 1000;
+    position: fixed;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 3em;
+}
+
+/* changement du couleur de fond */
+.navbar.scrolled {
+    background-color: var(--blanc);
+    /* couleur après scroll (exemple : bleu LinkedIn) */
+    box-shadow: inset 0 -1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links .logo {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: blue;
+}
+
+.logo a {
+    text-decoration: none;
+}
+
+.logo .logo-icon {
+    font-size: 1.4em;
+}
+
+.navbar.scrolled .change {
+    color: var(--deuxieme-couleur);
+}
+
+.logo .change {
+    color: var(--blanc);
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 2em;
+}
+
+.nav-links ul li a {
+    text-decoration: none;
+    color: var(--text-noir);
+    font-size: 1em;
+    transition: .3s ease-in;
+    font-weight: 500;
+}
+
+ul li a.home {
+    color: var(--text-blanc);
+}
+
+.nav-links ul li a:hover {
+    color: var(--text-blanc);
+    border-bottom: 1px solid black;
+}
+
+/* liens socials */
+.pages-socials {
+    display: flex;
+    gap: 1em;
+}
+
+.pages-socials-spans {
+    display: flex;
+    gap: .4em;
+}
+
+.pages-socials-spans span {
+    font-size: 1.4em;
+    cursor: pointer;
+    transition: .3s ease-in;
+}
+
+.pages-socials-spans span:first-child {
+    color: var(--text-blanc);
+}
+
+.pages-socials-spans span:nth-child(2) {
+    color: #0A66C2;
+}
+
+.pages-socials-spans span:nth-child(3) {
+    color: red;
+}
+
+.pages-socials-spans span:hover {
+    opacity: .6;
+}
+
+.pages-socials #notification {
+    font-size: 1.4em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* le style du contenue du  header_container*/
+.header_container {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to right,
+            rgba(140, 255, 255, 0.7),
+            /* blanc très visible à gauche */
+            rgba(18, 172, 142, 0.7),
+            /* vert intense au milieu */
+            rgba(18, 172, 142, 0.6)),
+        url("images/header.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.header_content .dispo {
+    margin-bottom: 2em;
+    margin-top: 7em;
+}
+
+.header_content .dispo a {
+    padding: 5px 10px;
+    border-radius: 7px;
+    background-color: var(--blanc);
+    color: var(--text-blanc);
+    font-size: .8em;
+    text-decoration: none;
+}
+
+.titre_header h1 {
+    font-size: 2.5em;
+    width: 600px;
+    font-weight: 800;
+    text-shadow: #000;
+    letter-spacing: .5px;
+}
+
+.titre_header p {
+    font-size: 1.1em;
+    width: 650px;
+    margin-top: 1.2em;
+    line-height: 1.5;
+    opacity: .7;
+    margin-bottom: 1.5em;
+}
+
+.socials_header {
+    display: flex;
+    gap: 3.5em;
+    margin-bottom: 1.2em;
+}
+
+.socials_header p {
+    font-size: 0.9em;
+}
+
+.socials_header p span {
+    padding: 4px 5px;
+    font-size: 0.8em;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, .1);
+    color: blue;
+    cursor: pointer;
+}
+
+.btns_header {
+    display: flex;
+    gap: 2em;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+.btns_header button {
+    padding: .6em 1em;
+    cursor: pointer;
+    transition: .5s ease-in;
+    font-size: .9em;
+    border-radius: 5px;
+}
+
+.prendezVous {
+    /* background-color: var(--deuxieme-couleur); */
+    background-color: var(--couleur-noir);
+    border: none;
+    color: var(--blanc);
+}
+
+.prendezVous:hover {
+    opacity: .7;
+}
+
+.urgence {
+    /* background-color: transparent;
+    border: 1px solid var(--blanc); */
+    border: none;
+    background-color: var(--deuxieme-couleur);
+    color: var(--blanc);
+}
+
+.urgence:hover {
+    background-color: var(--couleur-noir);
+    border: none;
+
+}
+
+/* messagerie */
+#messagerie {
+    position: fixed;
+    font-size: 2em;
+    padding: 6px 8px;
+    border-radius: 50%;
+    background-color: var(--text-noir);
+    right: 3.5em;
+    bottom: 50px;
+    cursor: pointer;
+    color: var(--blanc);
+    transition: .3s ease-in;
+    z-index: 1000;
+}
+
+/* fenetre de chat */
+#dialogue {
+    position: fixed;
+    bottom: 2.8em;
+    /* right: 5em; */
+    right: -500px;
+    width: 320px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 3000;
+    display: grid;
+    /* gap: 1em; */
+    padding: 1em 0.7em 0.4em;
+    transition: .3s ease-in;
+}
+
+.chat-header h4 {
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: .6px;
+}
+
+.chat-header,
+.chat-footer {
+    padding: 10px;
+    display: flex;
+    gap: 0.2em;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#close_chat,
+#send_message {
+    border: none;
+    font-size: 1.4em;
+    font-weight: bold;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#send_message {
+    color: var(--couleur-noir);
+}
+
+#close_chat {
+    color: red;
+    transition: .3s ease-in;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 8px;
+    outline: none;
+    border: 1px solid var(--couleur-noir);
+    pointer-events: fill;
+}
+
+.chat-footer input:focus {
+    border: 2px solid var(--couleur-noir);
+}
+
+#close_chat:hover {
+    opacity: .5;
+}
+
+#chat-body p {
+    font-size: 0.9em;
+}
+
+
+#chat-body {
+    display: grid;
+    gap: 0.7em;
+    height: 250px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+
+#messagerie:hover {
+    opacity: .6;
+}
+
+/* section main (principale) */
+
+/* section service */
+.service-descrip {
+    margin-top: 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service-descrip div h2 {
+    font-size: 1.7em;
+    font-weight: 700;
+    text-shadow: var(--text-noir);
+    margin-bottom: .3em;
+    letter-spacing: .4px;
+}
+
+.service-descrip div p {
+    width: 450px;
+    font-size: 1em;
+    opacity: .8;
+    line-height: 1.5;
+}
+
+.service-descrip div .btn_service {
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid var(--couleur-noir);
+    font-size: .9em;
+    cursor: pointer;
+    transition: .3s ease-in;
+    letter-spacing: .3px;
+}
+
+.service-descrip div .btn_service:hover {
+    background-color: var(--couleur-noir);
+    color: var(--blanc);
+}
+
+.service_grid {
+    margin-top: 2.5em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+}
+
+.service_card {
+    background-color: var(--blanc);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+    border-radius: 8px;
+    transition: .3s ease-in;
+    cursor: pointer;
+}
+
+.service_card:hover {
+    transform: scale(1.01);
+}
+
+.service_card img {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service_card_content {
+    display: grid;
+    gap: .5em;
+    padding: 10px;
+}
+
+.service_nom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.service_nom h4 {
+    font-size: 1.1em;
+    color: var(--couleur-noir);
+}
+
+.service_nom p {
+    font-size: 0.7em;
+    padding: 2px 4px;
+
+}
+
+.cript {
+    font-size: 0.9em;
+    opacity: .7;
+    margin: .4em 0.5em;
+}
+
+.dispo_border {
+    border: 1px solid var(--couleur-noir);
+    border-radius: 6px;
+    color: var(--couleur-noir);
+}
+
+.non-dispo_border {
+    border: 1px solid var(--deuxieme-couleur);
+    border-radius: 6px;
+    color: var(--deuxieme-couleur);
+}
+
+.dispo_soigne {
+    display: grid;
+    gap: 0.3em;
+}
+
+.dispo_soigne p {
+    font-size: 0.8em;
+}
+
+.dispo_soigne p span {
+    color: var(--couleur-noir);
+}
+
+.crenaux {
+    font-size: 0.9em;
+    text-align: right;
+    color: var(--premier-couleur);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.card_specialistes {
+    font-size: 0.8em;
+    display: grid;
+    gap: 5px;
+}
+
+/* ssection a propos de nous */
+.propos_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 5em;
+    gap: 1.5em;
+    justify-items: center;
+    /* align-items: center; */
+}
+
+.propos_description h2 {
+    font-size: 1.7em;
+    font-weight: 700;
+    text-shadow: #000;
+    margin-bottom: 1em;
+    letter-spacing: .4px;
+}
+
+.propos_description p {
+    font-size: 1em;
+    letter-spacing: .2px;
+    opacity: .8;
+    text-align: justify;
+}
+
+.propos_image img {
+    width: 320px;
+    border-radius: 5px;
+}
+
+/* section prendre rendez-vous */
+.rendez_vous-contanier {
+    margin-top: 5em;
+}
+
+.rendez_vous-contanier h2 {
+    font-size: 1.7em;
+    font-weight: 700;
+    text-shadow: #000;
+    margin-bottom: .2em;
+    letter-spacing: .4px;
+    text-align: center;
+}
+
+.rendez_vous-contanier .rendeez_vous_text {
+    font-size: 1em;
+    letter-spacing: .2px;
+    opacity: .8;
+    text-align: center;
+}
+
+.rendez_vous_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 2em;
+    gap: 1em;
+}
+
+.rendez_vous_card {
+    text-align: center;
+    padding: 1.5em 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.rendez_vous_card:hover {
+    transform: scale(1.02);
+}
+
+.rendez_vous_card a {
+    text-decoration: none;
+}
+
+.rendez_vous_card a span {
+    padding: 8px 10px;
+    font-size: 1.5em;
+    color: var(--blanc);
+    border-radius: 50%;
+    background-color: var(--premier-couleur);
+}
+
+.rendez_vous_card a h4 {
+    color: var(--text-noir);
+    font-size: 0.9em;
+    margin: 1.2em 0;
+    font-weight: 700;
+}
+
+.rendez_vous_card a p {
+    font-size: 0.9em;
+    color: #000;
+}
+
+.appel_card {
+    background-image: linear-gradient(to right,
+            rgba(140, 255, 255, 0.8),
+            /* blanc très visible à gauche */
+            rgba(18, 172, 142, 0.8),
+            /* vert intense au milieu */
+            rgba(18, 172, 142, 0.7)),
+        url("images/appel.jpg");
+    background-position: center;
+    background-size: cover;
+    color: var(--blanc);
+}
+
+.appel_card span {
+    background-color: var(--blanc) !important;
+    color: #000 !important;
+}
+
+/* section pourquoi nous */
+.pouquoi_nous {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 5em;
+    gap: 1.5em;
+    justify-items: center;
+}
+
+.pouquoi_nous .pourquoi_image img {
+    width: 320px;
+    border-radius: 5px;
+}
+
+.pouquoi_nous .pourquoi_description h2 {
+    font-size: 1.7em;
+    font-weight: 700;
+    text-shadow: #000;
+    margin-bottom: .5em;
+    letter-spacing: .4px;
+}
+
+.pouquoi_nous .pourquoi_description .pourquoi_description_para {
+    font-size: .9em;
+    text-align: justify;
+    letter-spacing: .2px;
+    opacity: .8;
+}
+
+.pourquoi_descrip_grid {
+    margin-top: 1em;
+    display: grid;
+    gap: 0.7em;
+}
+
+.pourquoi_descrip_card {
+    /* align-items: center; */
+    display: flex;
+    gap: 0.7em;
+}
+
+.pourquoi_descrip_card span {
+    padding: 0 10px;
+    background-color: var(--blanc);
+    align-content: center;
+    border-radius: 4px;
+    color: var(--couleur-noir);
+    font-size: 1.2em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+}
+
+.pourquoi_descrip_card_text {
+    padding: 5px;
+    background-color: var(--blanc);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+}
+
+.pourquoi_descrip_card_text h4 {
+    font-size: 1em;
+    margin-bottom: 0.4em;
+    color: var(--text-noir);
+}
+
+.pourquoi_descrip_card_text p {
+    font-size: 0.9em;
+    text-align: justify;
+}
+
+/* parie specialistes */
+.specialistes {
+    margin-top: 5em;
+}
+
+.header_specialiste {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_specialiste div h2 {
+    font-size: 1.7em;
+    font-weight: 700;
+    text-shadow: var(--text-noir);
+    margin-bottom: .2em;
+    letter-spacing: .4px;
+}
+
+.header_specialiste div p {
+    width: 530px;
+    font-size: 1em;
+    opacity: .8;
+    line-height: 1.5;
+}
+
+.head_specialiste_icons {
+    display: flex;
+    gap: 10px;
+}
+
+.head_specialiste_icons span {
+    background-color: var(--couleur-blanc);
+    color: var(--couleur-noire);
+    padding: 8px;
+    font-weight: 600;
+    transition: .3s ease-in;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.head_specialiste_icons span:hover {
+    opacity: .5;
+}
+
+.doctor_grid {
+    margin-top: 2.5em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+}
+
+.doctor_card {
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.doctor_card_image {
+    position: relative;
+    overflow: hidden;
+}
+
+.doctor_card_image img {
+    width: 100%;
+    object-fit: cover;
+    height: 380px;
+}
+
+.icons_socials {
+    position: absolute;
+    left: 0;
+    bottom: -4em;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    transition: .5s;
+}
+
+.icons_socials span {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 1.2em;
+    color: var(--text-noir);
+    background-color: var(--blanc);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.icons_socials span:hover {
+    color: var(--premier-couleur);
+}
+
+.doctor_card:hover .icons_socials {
+    bottom: 2em;
+}
+
+.doctor_card h4 {
+    margin-top: .5em;
+    font-size: .9em;
+    font-weight: 600;
+    color: var(--text-noir);
+}
+
+.doctor_card p {
+    margin-bottom: 1em;
+    color: var(--texte-blanc);
+}
+
+/* partie footer */
+.section_footer_container {
+    background-color: var(--couleur-blanc);
+    padding-bottom: 1.5em;
+}
+
+.section_footer-content {
+    display: grid;
+    grid-template-columns: 400px repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+}
+
+.card_footer_content_desc h4 {
+    margin: 1em 0;
+}
+
+.card_footer_content_desc h4 a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em;
+}
+
+.card_footer_content_desc h4 a span {
+    color: var(--deuxieme-couleur);
+}
+
+.card_footer_content_desc p {
+    font-size: 1.1em;
+    color: var(--couleur-noire);
+    line-height: 1.2;
+    margin-bottom: 1em;
+}
+
+.card_footer_content_inf {
+    display: grid;
+    gap: 1em;
+    /* margin-bottom: 1px; */
+}
+
+.card_footer_content_inf h5 {
+    font-weight: 600;
+    font-size: 1.1em;
+    color: var(--couleur-noire);
+    margin-top: 1em;
+}
+
+.card_footer_content_inf a {
+    text-decoration: none;
+    color: var(--text-noir);
+    font-size: .9em;
+}
+
+.card_footer_content_inf p {
+    font-size: .8em;
+    color: var(--couleur-noire);
+    cursor: pointer;
+}
+
+/* copiright */
+.copiright {
+    padding: 8px 5em;
+    background-color: var(--deuxieme-couleur);
+    display: flex;
+    justify-content: space-between;
+    color: var(--blanc);
+}
+
+.copiright p {
+    font-size: 0.8em;
+}
+
+/* ---------------------------------------------------------------------------- */
+
+/* partie responsive  */
+
+@media (max-width: 1200px) {
+    main {
+        width: 100%;
+    }
+}
+
+/* >= 992 (grande tablettes ou petit lantop) */
+@media (max-width: 992px) {
+
+    /* les cards du section service */
+
+    .service_grid {
+        gap: 1em;
+    }
+
+    /* gap entre les elements du à propos de nous */
+    .propos_container {
+        gap: 1em;
+    }
+
+    /* section pourquoi nous */
+    .pouquoi_nous {
+        gap: 1em;
+    }
+
+    /* section specialistes doctor_grid */
+    .doctor_grid {
+        gap: 1em;
+    }
+}
+
+/* Petits écrans (mobiles paysage, tablettes ≤ 768px) */
+@media (max-width: 768px) {
+
+    /* section_container */
+    .section_container {
+        padding: 0 2em;
+    }
+
+    .navbar {
+        padding: 0 2em;
+        z-index: 1000;
+        position: fixed;
+    }
+
+    /* liens de navigations */
+    .nav-links {
+        position: relative;
+        width: 100%;
+    }
+
+    .nav-links ul {
+        position: absolute;
+        flex-direction: column;
+        top: -400px;
+        width: 100%;
+        transition: .5s ease-in;
+        padding: 10px 8px;
+        gap: 0.9em;
+        background-color: var(--blanc);
+    }
+
+    .nav-links ul li {
+        padding: 5px 10px;
+        transition: .3s ease-in;
+    }
+
+    .nav-links ul li:hover {
+        background-color: rgba(0, 0, 0, .1);
+    }
+
+    /* cacher les icons du navigation */
+    .pages-socials-spans,
+    #notification {
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        top: 0;
+        border: 0;
+        margin: -1px;
+        padding: 0;
+    }
+
+    /* bouton open_menu */
+    #open_menu {
+        width: 25px;
+        height: 25px;
+        top: .8em;
+        background-color: transparent;
+        right: 2em;
+        font-size: 1.5em;
+        transition: .3s ease-in;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    /* apparition du menu deroullant */
+    .navbar.menu_deroullant .nav-links ul {
+        top: 2.5em;
+    }
+
+    /* changement du bouton toogle */
+    .navbar.menu_deroullant #close_menu {
+        width: 25px;
+        height: 25px;
+        top: .8em;
+        background-color: transparent;
+        right: 2em;
+        font-size: 1.5em;
+        transition: .3s ease-in;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .navbar.menu_deroullant #open_menu {
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        /* top: 0; */
+        border: 0;
+        margin: -1px;
+        padding: 0;
+    }
+
+    /* section sevice */
+    .service_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* propos description */
+    .propos_description h2 {
+        margin-bottom: 0.5em;
+    }
+
+    .propos_description p {
+        font-size: 0.9em;
+    }
+
+    /* image à propos */
+    .propos_image img {
+        width: 300px;
+    }
+
+    /* texte rendez-vous */
+    .rendez_vous_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rendez_vous-contanier .rendeez_vous_text {
+        font-size: .9em;
+    }
+
+    .rendez_vous_card p {
+        padding: 0.2em .5em;
+    }
+
+    /* pourquoi nous */
+    .pouquoi_nous .pourquoi_image img {
+        width: 300px;
+    }
+
+    .pouquoi_nous {
+        gap: 1em;
+    }
+
+    .pourquoi_descrip_grid {
+        gap: 0.5em;
+    }
+
+    /* specialiqtes */
+    .doctor_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2em;
+        margin-bottom: 4em;
+    }
+
+    /* footer */
+    .section_footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 576 pour les mobiles */
+@media (max-width: 576px) {
+    body {
+        width: 630px;
+    }
+
+    .nav-links .logo {
+        font-size: 2em;
+
+    }
+
+    #open_menu {
+        font-size: 2em;
+        height: auto;
+        width: auto;
+    }
+
+    /* apparition du menu deroullant */
+    .navbar.menu_deroullant .nav-links ul {
+        top: 3.5em;
+    }
+
+    .nav-links ul li a {
+        font-size: 2.5em;
+    }
+
+    /* header */
+    .header_container {
+        height: auto;
+        padding-bottom: 2em;
+    }
+
+    .header_content .dispo {
+        margin-top: 10em;
+    }
+
+    .logo .logo-icon {
+        font-size: 1.5em;
+    }
+
+    .nav-links ul li a {
+        font-size: 1.3em;
+    }
+
+    .header_content {
+        width: 100%;
+    }
+
+    .titre_header p {
+        width: 500px;
+        font-size: 1.5em;
+        opacity: 1;
+    }
+
+    .btns_header {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .btns_header button {
+        padding: 1.2em;
+        font-size: 1.1em;
+    }
+
+    /* overlay */
+    #overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.3);
+        /* couche sombre transparente */
+        backdrop-filter: blur(6px);
+        /* 🎯 flou du fond */
+        z-index: 9;
+        display: none;
+        /* caché par défaut */
+    }
+
+    /* fenetre chat */
+    #dialogue {
+        width: 500px;
+        backdrop-filter: blur(5px) contrast(1.2);
+    }
+
+    .chat-header h4 {
+        font-size: 2em;
+    }
+    #close_chat,
+    #send_message {
+        font-size: 2em;
+    }
+    #chat-body {
+        height: 420px;
+    }
+    #chat-body p {
+        font-size: 1.6em;
+    }
+    .chat-footer input {
+        padding: 20px;
+        font-size: 1.5em;
+    }
+
+    /* service */
+    .service-descrip {
+        align-items: start;
+    }
+
+    .service-descrip div h2 {
+        font-size: 2em;
+    }
+
+    .service-descrip div p {
+        width: 380px;
+        font-size: 1.5em;
+    }
+
+    .service-descrip div .btn_service {
+        font-size: 1.5em;
+    }
+
+    .service_grid {
+        grid-template-columns: 1fr;
+        gap: 2em;
+    }
+
+    .service_card img {
+        height: 400px;
+    }
+
+    .cript {
+        font-size: 1.3em;
+    }
+
+    .dispo_soigne p {
+        font-size: 1.2em;
+    }
+
+    .service_nom h4 {
+        font-size: 1.3em;
+    }
+
+    /* rendez-vous */
+    .rendez_vous_grid {
+        grid-template-columns: 1fr;
+        padding: 0 1em;
+    }
+
+    .rendez_vous_card a span {
+        font-size: 1.8em;
+    }
+
+    .rendez_vous_card a h4 {
+        font-size: 1.5em;
+    }
+
+    .rendez_vous_card a p {
+        font-size: 1.3em;
+    }
+
+    /* section à propos */
+    .propos_container {
+        grid-template-columns: 1fr;
+        gap: 2.3em;
+    }
+
+    .propos_description p {
+        font-size: 1.3em;
+        opacity: 1;
+    }
+
+    .propos_image img {
+        width: 100%;
+    }
+
+    /* pourquoi nous */
+    .pouquoi_nous {
+        grid-template-columns: 1fr;
+        gap: 2.5em;
+    }
+
+    .pouquoi_nous .pourquoi_image img {
+        width: 100%;
+    }
+
+    .pouquoi_nous .pourquoi_description .pourquoi_description_para {
+        font-size: 1.4em;
+    }
+
+    .pourquoi_descrip_card_text h4 {
+        font-size: 1.2em;
+    }
+
+    .pourquoi_descrip_card_text p {
+        font-size: 1.2em;
+    }
+
+    /* specialistes */
+    .head_specialiste_icons {
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        padding: 0;
+        margin: -1px;
+        position: absolute;
+        top: 0;
+    }
+
+    .header_specialiste div p {
+        font-size: 1.3em;
+    }
+
+    /* sociale geaders */
+    .socials_header {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .doctor_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor_card_image img {
+        height: 700px;
+    }
+
+    /* footer */
+    .card_footer_content_desc h4 a {
+        font-size: 1.5em;
+    }
+
+    .card_footer_content_desc p {
+        font-size: 1.3em;
+    }
+
+    .card_footer_content_inf h5 {
+        font-size: 1.4em;
+    }
+
+    .card_footer_content_inf a {
+        font-size: 1.2em;
+    }
+
+    .card_footer_content_inf p {
+        font-size: 1.2em;
+    }
+
+    /* copiright */
+    .copiright {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.1em;
+        padding: 1em 0;
+    }
+
+    .copiright p {
+        font-size: 1.1em;
+    }
+
+    /* bouton messagerie */
+    #messagerie {
+        right: .8em;
+        font-size: 4.5em;
+        bottom: 4em;
+    }
+}

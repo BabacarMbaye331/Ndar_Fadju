@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link rendezVous.css -->
+    <link rel="stylesheet" href="../accueil.css">
+    <!-- link contact.css -->
+    <link rel="stylesheet" href="../styles/contact.css">
+    <!-- link remixicom pour les icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Contactez-nous</title>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="barre de navigation">
+            <div class="nav-links">
+                <div class="logo">
+                    <a href="../index.html"><span class="logo-icon"><i class="ri-service-line"></i></span> Ndar <span
+                            class="change" style="color: #fd923c;">Fadju</span>
+                    </a>
+                </div>
+                <ul id="liens_pages">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="rendezVous.html">Rendez-vous</a></li>
+                    <li><a href="urgence.html">Urgence</a></li>
+                    <li><a href="#" aria-current="accueil" class="home">Contact</a></li>
+                </ul>
+            </div>
+            <div class="pages-socials">
+                <div class="pages-socials-spans">
+                    <span><i class="ri-whatsapp-line"></i></span>
+                    <span><i class="ri-linkedin-fill"></i></span>
+                    <span><i class="ri-instagram-line"></i></span>
+                </div>
+                <span id="notification"><i class="ri-notification-3-line"></i></span>
+                <div class="togle_nav">
+                    <button id="open_menu" aria-controls="liens_pages" aria-expanded="false"><span><i
+                                class="ri-menu-3-line"></i></span></button>
+                    <button id="close_menu"><span><i class="ri-close-large-line"></i></span></button>
+                </div>
+            </div>
+        </nav>
+        <button aria-label="bouton message" role="chat"><span id="messagerie"><i
+                    class="ri-message-3-line"></i></span></button>
+    </header>
+
+    <main>
+        <section class="contact_container">
+            <p class="desc_contact"><span><i class="ri-phone-fill"></i></span> Contactez - nous</p>
+            <div class="section_container contact_content">
+                <div class="contact_content_info">
+                    <div class="details">
+                        <h2>Informations de contact</h2>
+                        <div class="contact_inf_grid">
+                            <div class="contact_inf_card">
+                                <span><i class="ri-phone-line"></i></span>
+                                <div>
+                                    <h4>Téléphone</h4>
+                                    <p>+221 78 072 37 37</p>
+                                    <p>Du Lundi au Vendredi. 8h30-18h30</p>
+                                </div>
+                            </div>
+                            <div class="contact_inf_card">
+                                <span><i class="ri-mail-ai-line"></i></span>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>ndarFdju@gmail.com</p>
+                                    <p>Réponse sous 48h ouvére</p>
+                                </div>
+                            </div>
+                            <div class="contact_inf_card">
+                                <span><i class="ri-map-pin-line"></i></span>
+                                <div>
+                                    <h4>Addresse</h4>
+                                    <p>Pikine Sor</p>
+                                    <p>Rue 212 avenue Pape Mbaye</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horaire_ouverture">
+                        <h3>Horaire d'ouverture</h3>
+                        <div>
+                            <p>Lundi Vendredi</p>
+                            <p>8h30 - 18h30</p>
+                        </div>
+                        <div>
+                            <p>Samedi</p>
+                            <p>9h - 17h</p>
+                        </div>
+                        <div>
+                            <p>Dimanche</p>
+                            <p>Fermé</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact_form">
+                    <h2>Formulaire de contact</h2>
+                    <form action="" role="contact" aria-label="nous contacter" class="form_contacter">
+                        <div class="libeler">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="libeler">
+                            <label for="prenom">Prenom</label>
+                            <input type="text" id="prenom" name="prenom" required>
+                        </div>
+                        <div class="libeler">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="libeler">
+                            <label for="sujet">Sujet</label>
+                            <select name="demande" id="sujet">
+                                <option value=""></option>
+                                <option value="">Demande d'information</option>
+                            </select>
+                        </div>
+                        <div class="libeler">
+                            <label for="meaasage_contact">Message</label>
+                            <textarea name="message_contact" id="meaasage_contact" rows="8"></textarea>
+                        </div>
+                        <button role="envoie" class="btn_envoie" type="submit">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <!-- partie javascript -->
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

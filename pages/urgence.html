@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link rendezVous.css -->
+    <link rel="stylesheet" href="../accueil.css">
+    <!-- link urgence.css -->
+    <link rel="stylesheet" href="../styles/urgence.css">
+    <!-- link remixicom pour les icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Urgence</title>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="barre de navigation">
+            <div class="nav-links">
+                <div class="logo">
+                    <a href="../index.html"><span class="logo-icon"><i class="ri-service-line"></i></span> Ndar <span
+                            class="change" style="color: #fd923c;">Fadju</span>
+                    </a>
+                </div>
+                <ul id="liens_pages">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="rendezVous.html">Rendez-vous</a></li>
+                    <li><a href="#" aria-current="accueil" class="home">Urgence</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="pages-socials">
+                <div class="pages-socials-spans">
+                    <span><i class="ri-whatsapp-line"></i></span>
+                    <span><i class="ri-linkedin-fill"></i></span>
+                    <span><i class="ri-instagram-line"></i></span>
+                </div>
+                <span id="notification"><i class="ri-notification-3-line"></i></span>
+                <div class="togle_nav">
+                    <button id="open_menu" aria-controls="liens_pages" aria-expanded="false"><span><i
+                                class="ri-menu-3-line"></i></span></button>
+                    <button id="close_menu"><span><i class="ri-close-large-line"></i></span></button>
+                </div>
+            </div>
+        </nav>
+        <!-- ovelay pour rendre mon page floue en format mobile -->
+        <div id="overlay"></div>
+        <!-- Fenêtre de chat (au début cachée) -->
+        <div id="dialogue" aria-haspopup="false" aria-hidden="false" role="fenêtre chat">
+            <div class="chat-header">
+                <h4>Assistant médical virtuel</h4>
+                <button id="close_chat"><i class="ri-close-line"></i></button>
+            </div>
+            <div id="chat-body">
+                <p><strong>IA:</strong> Bonjour 👋 Je suis votre assistant santé en ligne. Posez-moi une question.
+                </p>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat_input" placeholder="Écrivez votre question..." />
+                <button id="send_message"><i class="ri-send-plane-2-line"></i></button>
+            </div>
+        </div>
+        <!-- fin fenetre chat  -->
+
+        <button aria-label="bouton message" role="chat"><span id="messagerie"><i
+                    class="ri-message-3-line"></i></span></button>
+    </header>
+
+    <!-- contenue principale -->
+    <main>
+        <section class="service_urgence_container">
+            <p class="alert">
+                <span><i class="ri-alert-fill"></i></span>
+                Service d'urgence disponible 24h/24 - 7j/7
+            </p>
+            <section class="urgence_container">
+                <div class="section_container">
+                    <div class="urgence_content">
+                        <div class="urgence_content_description">
+                            <h2>Service d'urgence</h2>
+                            <p class="urgence_descript">
+                                Prise en charge médicale immédiate 24h/24 et 7j/7. Notre équipe de professionnels de
+                                santé
+                                est mobilisée pour vous accueillir dans des meilleurs condiations.
+                            </p>
+                            <div class="estime">
+                                <span class="clock"><i class="ri-timer-line"></i></span>
+                                <div>
+                                    <h5>Temps d'attente actuel</h5>
+                                    <p>Environ 45 minutes</p>
+                                    <p><span><i class="ri-circle-fill"></i></span> Influence modérée</p>
+                                </div>
+                            </div>
+                            <a href="#localisation"><button class="itineraire">Voire l'itinéraire</button></a>
+                        </div>
+                        <div class="urgence_content_image">
+                            <img src="../images/hopitale.jpg" alt="">
+                        </div>
+                    </div>
+
+                    <!-- services urgences disponible -->
+                    <section class="urgence_disponible">
+                        <h2>Services d'urgence disponible</h2>
+                        <div class="urgence_grid">
+                            <div class="urgence_card">
+                                <span><i class="ri-user-line"></i></span>
+                                <div>
+                                    <h4>Urgence adulte</h4>
+                                    <p>
+                                        Prise en charge des personnes plus de 15 ans pour toute urgence medicale et
+                                        chirurgicales.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Diagne</p>
+                                </div>
+                            </div>
+                            <div class="urgence_card">
+                                <span><i class="ri-service-fill"></i></span>
+                                <div>
+                                    <h4>Urgence pédiatrique</h4>
+                                    <p>
+                                        Service spécialisé pour les enfants de 0 à 15 ans avec équipe pédagogique
+                                        dédiée.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Faty Mbaye</p>
+                                </div>
+                            </div>
+                            <div class="urgence_card">
+                                <span><i class="ri-radar-fill"></i></span>
+                                <div>
+                                    <h4>Urgence psychatrique</h4>
+                                    <p>
+                                        Accueil et prise en charge des urgences en mentale pour une équipe spécialisée.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Oumar Ndar</p>
+                                </div>
+                            </div>
+                            <div class="urgence_card">
+                                <span><i class="ri-stethoscope-fill"></i></span>
+                                <div>
+                                    <h4>Urgence gynéchologique</h4>
+                                    <p>
+                                        Consultation urgence en gynéchologique par des ophtalmologues de garde.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Saly Kâ</p>
+                                </div>
+                            </div>
+                            <div class="urgence_card">
+                                <span><i class="ri-shapes-fill"></i></span>
+                                <div>
+                                    <h4>Urgence dentaires</h4>
+                                    <p>
+                                        Service d'urgence dentaire pour les douleurs et traumatisme bucco-dentaires.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Ousmane Bâ</p>
+                                </div>
+                            </div>
+                            <div class="urgence_card">
+                                <span><i class="ri-steam-fill"></i></span>
+                                <div>
+                                    <h4>Urgence ophtamologiques</h4>
+                                    <p>
+                                        Prise en charge des urgences occulaires par des ophtamologues de garde.
+                                    </p>
+                                    <p class="urgence_doctor">Dr. Daouda Seck</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="info_urgence">
+                        <div class="info_urgence_container">
+                            <div class="info_urgence_pratique">
+                                <h3>Informations pratiques</h3>
+                                <div class="contain_pratique">
+                                    <div class="inf_pratique_doc">
+                                        <h4><span><i class="ri-folder-open-fill"></i></span> Documents à fournir</h4>
+                                        <ul role="listes documents à fournir" aria-label="documents du patients">
+                                            <li>Carte d'identité ou passeport</li>
+                                            <li>Carte vitale et mituel</li>
+                                            <li>Ordonnances en cours</li>
+                                            <li>Carte de santé(pour les enfants)</li>
+                                            <li>Resultats d'examen récentes</li>
+                                        </ul>
+                                    </div>
+                                    <div class="trie_urgence">
+                                        <h4><span><i class="ri-git-close-pull-request-line"></i></span> Trie d'urgences
+                                        </h4>
+                                        <p><span style="color: red;"><i
+                                                    class="ri-checkbox-blank-circle-fill"></i></span>
+                                            Urgence vitale -Prise en charge immédiate</p>
+                                        <p><span style="color: green;"><i
+                                                    class="ri-checkbox-blank-circle-fill"></i></span>
+                                            Urgence -Prise en charge rapide</p>
+                                        <p><span style="color: orange;"><i
+                                                    class="ri-checkbox-blank-circle-fill"></i></span>
+                                            Peu urgence :Attentes possible</p>
+                                        <p><span style="color: yellow;"><i
+                                                    class="ri-checkbox-blank-circle-fill"></i></span>
+                                            Non urgence :Consultation programmé</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info_localisation">
+                                <h3>Localisation</h3>
+                                <div class="localisation_contain">
+                                    <div class="carte" id="localisation">
+                                        <iframe role="localisation"
+                                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d30678.477578177135!2d-16.506309!3d16.023419!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xe95564b64d5b6f1%3A0x1efca5de99a9b8f4!2sCentre%20Hospitalier%20R%C3%A9gional%20de%20Saint-Louis!5e0!3m2!1sfr!2sus!4v1758370467723!5m2!1sfr!2sus"
+                                            width="100%" height="280" style="border:0;" allowfullscreen=""
+                                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    </div>
+                                    <div class="lieu">
+                                        <h4>Accé aux urgences</h4>
+                                        <div class="lieu_container">
+                                            <div class="lieu_content">
+                                                <span><i class="ri-map-pin-line"></i></span>
+                                                <div>
+                                                    <h5>Addresse SAint-Louis</h5>
+                                                    <p>Pikine Tableau Walo</p>
+                                                </div>
+                                            </div>
+                                            <div class="lieu_content">
+                                                <span><i class="ri-car-line"></i></span>
+                                                <div>
+                                                    <h5>Parking</h5>
+                                                    <p>Parking disponible(gratuit)</p>
+                                                </div>
+                                            </div>
+                                            <div class="lieu_content">
+                                                <span><i class="ri-bear-smile-line"></i></span>
+                                                <div>
+                                                    <h5>Transport en commun</h5>
+                                                    <p>Sor, Pikine(ligne: 1,5, 7, 8)</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- partie footer pied du page -->
+    <footer>
+        <section class="section_footer_container">
+            <div class="section_container section_footer-content">
+                <div class="card_footer_content_desc">
+                    <h4><a href="#"><i class="ri-service-line"></i> Ndar <span>Fadju</span></a></h4>
+                    <p>
+                        Ndar Fadju est une plateforme hospitalière en ligne conçue pour rapprocher les services de
+                        santé
+                        des populations.
+                    </p>
+                    <p>
+                        Son objectif est de moderniser l'accès aux soins en offrant un espace numérique
+                        complet, intuitif et sécurisé.
+                    </p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Pages</h5>
+                    <a href="#">Accueil</a>
+                    <a href="pages/service.html">Services</a>
+                    <a href="#">Rendez-vous</a>
+                    <a href="#">Urgence</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Services</h5>
+                    <p>Termes de recherche</p>
+                    <p>Recherche avancés</p>
+                    <p>Polotique de confidentialité</p>
+                </div>
+                <div class="card_footer_content_inf">
+                    <h5>Contacts</h5>
+                    <p><i class="ri-map-pin-fill"></i> 221, Saint_Louis Sénégal, Pikine Tableau Walo</p>
+                    <p><i class="ri-mail-fill"></i> support@fadju.com</p>
+                    <p><i class="ri-phone-fill"></i> (+221) 77 072 20 20</p>
+                </div>
+            </div>
+        </section>
+        <section class="copiright">
+            <p>
+                copiright @2025 Ndar Fadju une platforme hospitalier
+            </p>
+            <p>
+                <span><i class="ri-instagram-line"></i></span>
+                <span><i class="ri-facebook-fill"></i></span>
+                <span><i class="ri-service-fill"></i></span>
+                <span><i class="ri-twitter-fill"></i></span>
+            </p>
+        </section>
+    </footer>
+
+
+
+    <!-- partie javascript -->
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
